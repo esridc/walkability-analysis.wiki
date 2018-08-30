@@ -27,7 +27,7 @@ _Category weight_ : Weights allocated based on degree of importance assigned by 
 
 _Distance weight_ : Points within 1 minute will always have distance weight 1, while points within 9-10 minutes (for raster) will always have weight 0.5 (i.e., assuming that walking 1 minute is always considered twice as advantageous as walking the maximum walkable distance). For the remaining points, a linear decay is assumed, based on the increasing walk-time distances.
 
-_Proximity rank weight_ : The indicator point closest to the sample will have rank 1, and subsequently farther points will have ranks 2, 3 and so on. Closeness rank weights are computed assuming a logistic decay based on the desired number of instances per indicator.  Eg. If 3 transit stops are requested by the user and if 5 are found within the service area, the closest 3 will have a higher weight followed by a steep drop in the other weights of the other 2 transit stops. The desired weight for rank 4 is preset to 0.2.
+_Proximity rank weight_ : The indicator point closest to the sample will have rank 1, and subsequently farther points will have ranks 2, 3 and so on. Closeness rank weights are computed assuming a logistic decay based on the desired number of instances per indicator.  Eg. If 3 transit stops are requested by the user and if 5 are found within the service area, the closest 3 will have a higher weight followed by a steep drop in the weights of the other 2 transit stops. The desired weight for rank 4 is preset to 0.2.
 
 _Area Characteristics weight_ : This is calculated based on the presence of negative impact parameters (crime, crashes involving pedestrians) and positive impact parameters (historical monuments, street trees) in a service area, relative (percentage) to the city.
 
