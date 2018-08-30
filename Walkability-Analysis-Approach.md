@@ -10,8 +10,8 @@ A graph is generated with street segments, where weight of each edge is assumed 
 
 ### 4. Configure parameters
 In the vector community analysis setup, the user will be allowed to customize his analysis by modifying the following parameters:
-* Indicators required (from among grocery, hospital, school, transit) and degree of importance
-* Desired number of indicators within
+* Indicators required (from among grocery, hospital, school, transit) and degree of importance (see _Category Weight_)
+* Desired number of indicators around
 * Desired walk time
 
 For the raster requisite analysis setup, following assumptions are made to generalize this analysis across the entire city.
