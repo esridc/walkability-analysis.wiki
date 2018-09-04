@@ -31,3 +31,4 @@ _Proximity rank weight_ : The indicator point closest to the sample will have ra
 
 _Area Indicators weight_ : This is calculated based on the presence of negative impact indicators (crime, crashes involving pedestrians) and positive impact indicators (historical monuments, street trees) in a service area, relative (percentage) to the city.
 
+To peruse the mathematical model of this analysis approach, follow [this](https://github.com/esridc/walkability-analysis/wiki/Walkabilty-mathematical-model) link. 
